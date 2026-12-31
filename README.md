@@ -11,6 +11,24 @@
 
 ---
 
+
+<!-- synter-canonical-mcp-block -->
+## Quick Install: TikTok Ads MCP (Remote OAuth, Node & Pure-Python PyPI)
+
+Connect Claude Code, Cursor, Codex, OpenCode, or Gemini CLI to **TikTok Ads** alongside 30+ ad, analytics, and commerce platforms through one MIT-licensed MCP server:
+
+- **Remote Hosted MCP (OAuth 2.1, zero API keys):** `https://mcp.synterai.com`
+- **Node.js / npx:** `npx -y @synterai/mcp-server` (8-client auto-setup: `npx -y @synterai/mcp-server init --yes`)
+- **Pure-Python PyPI (`uvx`, zero Node.js required):** `uvx synter-tiktok-ads-mcp` (or umbrella `uvx synter-ads-mcp`)
+- **Homebrew:** `brew install Synter-Media-AI/tap/synter-mcp`
+- **CI/CD PR Growth Gate:** `npx -y @synterai/mcp-server init --ci`
+
+### Pricing, Guardrails & Agency Multi-Tenant API
+- **Free unlimited own-account reads (`$0.00`):** Reporting, waste audits, pacing, attribution, and `dry_run: true` previews carry `$0.00` fees and no weekly call cap.
+- **Unlimited `$0.00` routine ad writes on all paid plans:** Solo (`$20/mo`), Team (`$149/mo`), Scale (`$500/mo`), and Custom include unlimited routine campaign, ad-group, budget, bid, keyword, and status mutations at `$0.00` per write with `0%` ad spend markup. Credits apply only to optional AI creatives/video/landing pages and 3rd-party data enrichment.
+- **Safety by default:** New campaigns default to `PAUSED`, with dry-run previews, server-side spend guardrails, and post-write readback verification.
+- **Programmatic multi-tenant workspaces:** Agencies and embedded apps can provision isolated per-client workspaces, workspace-pinned API keys, and 30-minute single-use OAuth connect links via `POST /api/v1/workspaces` ([docs](https://docs.synterai.com/api/multi-tenant-auth)).
+
 ## Why TikTok Ads + AI?
 
 TikTok has 1.5 billion monthly active users spending an average of 95 minutes per day on the app. No other platform commands that level of attention. The algorithm is so good at surfacing relevant content that users don't just scroll — they watch, engage, and buy.
