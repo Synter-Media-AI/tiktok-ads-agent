@@ -29,7 +29,7 @@ An AI agent handles the API complexity while you focus on what matters — great
 
 ### Amp / Cursor / VS Code (Copilot)
 
-1. **Get a free API key** at [syntermedia.ai/developer](https://syntermedia.ai/developer)
+1. **Get a free API key** at [synterai.com/developer](https://synterai.com/developer)
 2. **Set the key:**
    ```bash
    export SYNTER_API_KEY=syn_your_key_here
@@ -249,4 +249,4 @@ Install the TikTok Pixel on your website and set up events (Purchase, AddToCart,
 
 MIT — see [LICENSE](LICENSE) for details.
 
-Built by [Synter](https://syntermedia.ai) · [Get API Key](https://syntermedia.ai/developer) · [Documentation](https://syntermedia.ai/docs)
+Built by [Synter](https://synterai.com) · [Get API Key](https://synterai.com/developer) · [Documentation](https://synterai.com/docs)
